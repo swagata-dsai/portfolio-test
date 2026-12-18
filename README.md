@@ -8,9 +8,6 @@ I build end-to-end machine learning pipelines and data-driven solutions that tra
 ## 🌐 Live Portfolio
 [Visit My Portfolio](https://swagata-dsai.github.io/portfolio-test/)
 
-## 📄 Portfolio PDF
-[View / Download My Portfolio](./Swagata_Das_Portfolio.pdf)
-
 ## 🛠 Technical Skills
 - Python, SQL, Pandas, NumPy
 - Scikit-learn, TensorFlow
