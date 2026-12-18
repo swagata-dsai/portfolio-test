@@ -1,14 +1,34 @@
-# Swagata Das — Portfolio
+# Swagata Das
+### MBA — Data Science & AI | Aspiring Data Analyst
 
-Static portfolio site. No build step.
+🚀 Welcome to my portfolio repository!
 
-## Deploy on GitHub Pages
-1. Create a repo (e.g. `swagata-dsai.github.io` or any name) and upload all files in this folder to the repo root.
-2. Repo Settings → Pages → Source: "Deploy from a branch" → Branch: `main`, folder `/ (root)`.
-3. Site goes live at `https://<username>.github.io/<repo>/`.
+I build end-to-end machine learning pipelines and data-driven solutions that transform raw data into meaningful business decisions.
 
-## Structure
-- `index.html`
-- `css/style.css`
-- `js/main.js`
-- `images/profile.jpg`
+## 🌐 Live Portfolio
+[Visit My Portfolio](https://swagata-dsai.github.io/portfolio-test/)
+
+## 📄 Portfolio PDF
+[View / Download My Portfolio](./Swagata_Das_Portfolio.pdf)
+
+## 🛠 Technical Skills
+- Python, SQL, Pandas, NumPy
+- Scikit-learn, TensorFlow
+- Power BI, Tableau, Advanced Excel
+- Streamlit, FastAPI, SQLite
+- Machine Learning, Customer Segmentation, Revenue Prediction
+
+## 💼 Featured Projects
+- **AUREX AI** — Enterprise Decision Intelligence
+- **Customer Revenue Intelligence** — Customer Segmentation & Revenue Prediction
+- **Silent Churn Predictor** — Behavioral Client Retention
+
+## 🎓 Education
+MBA — Data Science & AI  
+Chandigarh University | Apex Institute of Management  
+2025–2027
+
+## 📬 Connect With Me
+- Email: swagataofficial07@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/swagata-das-73a27934b)
+- [GitHub](https://github.com/swagata-dsai)
